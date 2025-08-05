@@ -1238,4 +1238,4 @@ GPSDriverAshtech::sendSurveyInStatusUpdate(bool active, bool valid, double latit
 	status.mean_accuracy = 0; // unknown
 	status.flags = (int)valid | ((int)active << 1);
 	surveyInStatus(status);
-}
+}//123123
